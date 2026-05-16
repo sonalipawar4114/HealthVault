@@ -1,0 +1,101 @@
+/* =========================================
+MAIN CONTAINER
+========================================= */
+
+#appointments-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 3rem;
+    width: 100%;
+    padding: 2rem;
+    flex-wrap: wrap;
+}
+
+/* =========================================
+CALENDAR
+========================================= */
+
+.calendar-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.react-calendar {
+    width: 22rem !important;
+    border-radius: 20px !important;
+    border: none !important;
+    padding: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* =========================================
+RIGHT PANEL
+========================================= */
+
+#appointments-list {
+    width: 100%;
+    max-width: 32rem;
+    background-color: rgb(108, 0, 0);
+    color: white;
+    border-radius: 24px;
+    padding: 25px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.appointments-title {
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+#appointments-list-box {
+    margin-top: 1rem;
+}
+
+/* =========================================
+APPOINTMENT CARD
+========================================= */
+
+.appointment-card {
+    background-color: transparent !important;
+    color: white !important;
+    border: 2px solid white !important;
+    border-radius: 15px !important;
+    margin-bottom: 15px;
+    padding: 20px !important;
+}
+
+.appointment-card h5 {
+    margin-bottom: 15px;
+}
+
+/* =========================================
+NO APPOINTMENTS
+========================================= */
+
+#no-appointments {
+    text-align: center;
+    padding: 2rem;
+}
+
+/* =========================================
+RESPONSIVE
+========================================= */
+
+@media screen and (max-width: 900px) {
+
+    #appointments-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #appointments-list {
+        width: 100%;
+    }
+
+    .react-calendar {
+        width: 100% !important;
+        max-width: 24rem;
+    }
+}

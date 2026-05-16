@@ -1,0 +1,247 @@
+/* ============================================
+   HEALTHVAULT - FOOTER STYLES
+   Modern, clean, larger fonts
+   ============================================ */
+
+/* Google Font Import - Clear, Modern Font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+/* Main Footer */
+footer {
+  width: 100%;
+  background: linear-gradient(135deg, #1e1b4b 0%, #312e81 50%, #1e1b4b 100%);
+  color: #e0e7ff;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  padding: 0;
+}
+
+/* ============================================
+   Back to Top Section
+   ============================================ */
+#footer-top {
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(99, 102, 241, 0.15);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.back-to-top {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 12px 24px;
+  border-radius: 50px;
+  font-size: 16px;
+  font-weight: 500;
+  color: #ffffff;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.back-to-top:hover {
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(99, 102, 241, 0.4);
+}
+
+.back-to-top svg {
+  font-size: 20px;
+}
+
+/* ============================================
+   Main Footer Content
+   ============================================ */
+#footer-main {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 60px;
+  padding: 60px 80px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* ============================================
+   Brand Section
+   ============================================ */
+#footer-brand {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.brand-logo {
+  flex-shrink: 0;
+}
+
+.brand-logo svg {
+  width: 48px;
+  height: 48px;
+}
+
+.brand-name {
+  font-size: 28px;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0 0 6px 0;
+  letter-spacing: -0.5px;
+  background: linear-gradient(135deg, #ffffff, #c7d2fe);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.brand-tagline {
+  font-size: 16px;
+  font-weight: 400;
+  color: #a5b4fc;
+  margin: 0;
+}
+
+/* ============================================
+   Links Section
+   ============================================ */
+#footer-links-section {
+  display: flex;
+  flex-direction: column;
+}
+
+.footer-heading {
+  font-size: 18px;
+  font-weight: 600;
+  color: #ffffff;
+  margin: 0 0 20px 0;
+  letter-spacing: 0.3px;
+}
+
+.footer-links-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.footer-link {
+  font-size: 16px;
+  font-weight: 400;
+  color: #c7d2fe;
+  text-decoration: none;
+  transition: all 0.2s ease;
+  display: inline-block;
+}
+
+.footer-link:hover {
+  color: #ffffff;
+  transform: translateX(5px);
+}
+
+/* ============================================
+   Social Section
+   ============================================ */
+#footer-social {
+  display: flex;
+  flex-direction: column;
+}
+
+.social-icons {
+  display: flex;
+  gap: 12px;
+}
+
+.social-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  color: #ffffff;
+  font-size: 24px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.social-icon:hover {
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(99, 102, 241, 0.4);
+}
+
+/* ============================================
+   Bottom Copyright
+   ============================================ */
+#footer-bottom {
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.2);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.copyright {
+  font-size: 14px;
+  font-weight: 400;
+  color: #a5b4fc;
+  margin: 0;
+}
+
+/* ============================================
+   Responsive - Tablet
+   ============================================ */
+@media screen and (max-width: 900px) {
+  #footer-main {
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    padding: 50px 40px;
+  }
+
+  #footer-brand {
+    grid-column: span 2;
+  }
+}
+
+/* ============================================
+   Responsive - Mobile
+   ============================================ */
+@media screen and (max-width: 600px) {
+  #footer-main {
+    grid-template-columns: 1fr;
+    gap: 35px;
+    padding: 40px 25px;
+    text-align: center;
+  }
+
+  #footer-brand {
+    grid-column: span 1;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .brand-text {
+    text-align: center;
+  }
+
+  #footer-links-section,
+  #footer-social {
+    align-items: center;
+  }
+
+  .footer-links-list {
+    align-items: center;
+  }
+
+  .footer-link:hover {
+    transform: none;
+  }
+
+  .social-icons {
+    justify-content: center;
+  }
+
+  .back-to-top {
+    padding: 10px 20px;
+    font-size: 15px;
+  }
+}

@@ -1,0 +1,447 @@
+/* =========================================
+   PREMIUM TABLET MANAGER UI
+   MODERN BLUE • PURPLE • CYAN THEME
+   NO GLOBAL STYLES
+========================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Urbanist:wght@500;600;700;800&display=swap');
+
+/* =========================================
+   PAGE
+========================================= */
+
+.page-container{
+
+    display:flex;
+
+    min-height:100vh;
+
+    background:
+        radial-gradient(circle at top left,
+        rgba(59,130,246,0.10),
+        transparent 28%),
+
+        radial-gradient(circle at bottom right,
+        rgba(168,85,247,0.10),
+        transparent 28%),
+
+        #f4f7fb;
+}
+
+/* =========================================
+   MAIN
+========================================= */
+
+.medicines-container{
+
+    width:100%;
+
+    padding:24px;
+}
+
+/* =========================================
+   HEADING
+========================================= */
+
+#medicines-heading{
+
+    width:fit-content;
+
+    margin:26px auto;
+
+    padding:16px 34px;
+
+    border-radius:999px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #3b82f6,
+            #8b5cf6
+        );
+
+    color:white;
+
+    font-family:'Urbanist',sans-serif;
+
+    font-size:1.4rem;
+
+    font-weight:800;
+
+    letter-spacing:-0.03em;
+
+    box-shadow:
+        0 14px 35px rgba(59,130,246,0.20);
+}
+
+/* =========================================
+   TABLE WRAPPER
+========================================= */
+
+#medicines-table{
+
+    background:white;
+
+    border-radius:34px;
+
+    padding:28px;
+
+    border:1px solid #e2e8f0;
+
+    box-shadow:
+        0 15px 45px rgba(15,23,42,0.06);
+
+    overflow:auto;
+}
+
+/* =========================================
+   ADD BUTTON
+========================================= */
+
+#add-medicine-button{
+
+    border:none;
+
+    outline:none;
+
+    padding:14px 26px;
+
+    border-radius:18px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #3b82f6,
+            #8b5cf6
+        );
+
+    color:white;
+
+    font-size:0.95rem;
+
+    font-weight:700;
+
+    transition:0.3s ease;
+
+    box-shadow:
+        0 12px 25px rgba(59,130,246,0.22);
+}
+
+#add-medicine-button:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:
+        0 18px 35px rgba(59,130,246,0.28);
+
+    filter:brightness(1.03);
+}
+
+/* =========================================
+   TABLE
+========================================= */
+
+#medicines-table table{
+
+    width:100%;
+
+    border-collapse:separate;
+
+    border-spacing:0 14px;
+}
+
+/* TABLE HEAD */
+
+#medicines-table thead tr{
+
+    background:
+        linear-gradient(
+            135deg,
+            #1e3a8a,
+            #312e81
+        );
+}
+
+#medicines-table th{
+
+    padding:18px 16px;
+
+    color:white;
+
+    font-size:0.9rem;
+
+    font-weight:700;
+
+    white-space:nowrap;
+}
+
+#medicines-table th:first-child{
+
+    border-top-left-radius:18px;
+    border-bottom-left-radius:18px;
+}
+
+#medicines-table th:last-child{
+
+    border-top-right-radius:18px;
+    border-bottom-right-radius:18px;
+}
+
+/* BODY */
+
+#medicines-table tbody tr{
+
+    background:white;
+
+    transition:0.25s ease;
+}
+
+#medicines-table tbody tr:hover{
+
+    transform:translateY(-2px);
+
+    box-shadow:
+        0 12px 24px rgba(59,130,246,0.10);
+}
+
+#medicines-table td{
+
+    padding:18px 16px;
+
+    background:#ffffff;
+
+    border-top:1px solid #e2e8f0;
+    border-bottom:1px solid #e2e8f0;
+
+    font-size:0.92rem;
+
+    font-weight:600;
+
+    color:#334155;
+}
+
+#medicines-table td:first-child{
+
+    border-left:1px solid #e2e8f0;
+
+    border-top-left-radius:18px;
+    border-bottom-left-radius:18px;
+}
+
+#medicines-table td:last-child{
+
+    border-right:1px solid #e2e8f0;
+
+    border-top-right-radius:18px;
+    border-bottom-right-radius:18px;
+}
+
+/* =========================================
+   MODAL
+========================================= */
+
+.modal-content{
+
+    border:none;
+
+    border-radius:28px;
+
+    overflow:hidden;
+
+    box-shadow:
+        0 24px 60px rgba(15,23,42,0.16);
+}
+
+.modal-header{
+
+    padding:20px 24px;
+
+    border-bottom:1px solid #e2e8f0;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(59,130,246,0.06),
+            rgba(139,92,246,0.06)
+        );
+}
+
+.modal-title{
+
+    font-family:'Urbanist',sans-serif;
+
+    font-weight:800;
+
+    letter-spacing:-0.03em;
+
+    color:#1e293b;
+}
+
+.modal-body{
+
+    padding:24px;
+}
+
+.modal-footer{
+
+    padding:20px 24px;
+
+    border-top:1px solid #e2e8f0;
+}
+
+/* =========================================
+   FORM INPUTS
+========================================= */
+
+.modal-body input,
+.modal-body select,
+.modal-body textarea{
+
+    width:100%;
+
+    border:1px solid #dbe4f0 !important;
+
+    border-radius:16px !important;
+
+    padding:14px 16px !important;
+
+    background:#f8fafc !important;
+
+    font-size:0.94rem !important;
+
+    transition:0.25s ease !important;
+
+    color:#1e293b !important;
+}
+
+.modal-body input:focus,
+.modal-body select:focus,
+.modal-body textarea:focus{
+
+    border-color:#3b82f6 !important;
+
+    box-shadow:
+        0 0 0 4px rgba(59,130,246,0.12) !important;
+
+    background:white !important;
+}
+
+/* =========================================
+   CHECKBOX
+========================================= */
+
+#inline-checkbox{
+
+    cursor:pointer;
+
+    transform:scale(1.05);
+}
+
+#inline-checkbox:checked{
+
+    background-color:#3b82f6;
+    border-color:#3b82f6;
+}
+
+/* =========================================
+   TOAST
+========================================= */
+
+#toasts .toast{
+
+    border:none !important;
+
+    border-radius:20px !important;
+
+    overflow:hidden;
+
+    box-shadow:
+        0 16px 40px rgba(15,23,42,0.14);
+}
+
+/* =========================================
+   BACK TO TOP
+========================================= */
+
+#back-to-top{
+
+    position:fixed;
+
+    right:24px;
+    bottom:24px;
+
+    width:56px;
+    height:56px;
+
+    padding:10px;
+
+    border-radius:18px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #06b6d4,
+            #3b82f6
+        );
+
+    color:white;
+
+    box-shadow:
+        0 16px 34px rgba(59,130,246,0.28);
+
+    transition:0.3s ease;
+
+    z-index:999;
+}
+
+#back-to-top:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:
+        0 20px 38px rgba(59,130,246,0.34);
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media screen and (max-width:768px){
+
+    .page-container{
+        flex-direction:column;
+    }
+
+    .medicines-container{
+        padding:14px;
+    }
+
+    #medicines-heading{
+
+        width:100%;
+
+        text-align:center;
+
+        font-size:1.15rem;
+
+        border-radius:22px;
+    }
+
+    #medicines-table{
+
+        padding:16px;
+
+        border-radius:24px;
+    }
+
+    #medicines-table table{
+
+        min-width:760px;
+    }
+
+    #back-to-top{
+
+        width:50px;
+        height:50px;
+    }
+}

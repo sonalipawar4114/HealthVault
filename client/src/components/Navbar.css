@@ -1,0 +1,154 @@
+/* Navbar container */
+.nav-container {
+  display: flex;
+  align-items: center;
+  padding: 12px 24px;
+  background: #ffffff;
+  width: 100%;
+  z-index: 100;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  font-family: 'Poppins', 'Segoe UI', sans-serif;
+}
+
+/* Logo container - clips the text below */
+.logo-container {
+  width: 60px;
+  height: 60px;
+  overflow: hidden;
+  border-radius: 12px;
+  margin-right: 12px;
+}
+
+/* Logo */
+.logo {
+  width: 60px;
+  height: 64px;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 0;
+}
+
+/* Heading */
+.heading {
+  font-size: 28px;
+  font-weight: 700;
+  color: #013220;
+  letter-spacing: 0.5px;
+}
+
+/* Right side buttons */
+.navbar-buttons {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Login/Register buttons */
+#login-button,
+#register-button {
+  border-radius: 12px !important;
+  padding: 10px 18px;
+  border: none !important;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+/* Login button */
+#login-button {
+  background: linear-gradient(135deg, #2563eb, #3b82f6);
+  color: white;
+}
+
+/* Register button */
+#register-button {
+  background: #f3f4f6;
+  color: #2563eb;
+}
+
+/* Hover effect */
+#login-button:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
+
+#register-button:hover {
+  background: #e5e7eb;
+  transform: translateY(-2px);
+}
+
+/* Dashboard + Logout buttons */
+#to-dashboard,
+#to-logout {
+  border-radius: 12px !important;
+  padding: 10px 18px;
+  border: none !important;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+/* Dashboard button */
+#to-dashboard {
+  background: linear-gradient(135deg, #2563eb, #3b82f6);
+  color: white;
+}
+
+/* Logout button */
+#to-logout {
+  background: #f3f4f6;
+  color: #ef4444;
+}
+
+/* Hover effects */
+#to-dashboard:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
+
+#to-logout:hover {
+  background: #fee2e2;
+  transform: translateY(-2px);
+}
+
+/* Button container */
+.navbar-button-container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Logs button */
+.navbar-button-container button {
+  border-radius: 12px !important;
+}
+
+/* Responsive */
+@media screen and (max-width: 480px) {
+  .heading {
+    font-size: 20px;
+  }
+
+  #to-dashboard span,
+  #to-logout span,
+  #login-button span,
+  #register-button span {
+    display: none;
+  }
+
+  .navbar-button-container button {
+    padding: 8px 10px;
+  }
+  
+  #login-button,
+  #register-button {
+    padding: 8px 10px;
+  }
+}
